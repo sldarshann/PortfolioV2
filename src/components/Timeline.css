@@ -1,0 +1,127 @@
+.timeline-container {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  max-width: 1000px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.timeline-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 20px;
+  width: 2px;
+  background: var(--accent-primary, #06b6d4);
+  opacity: 1;
+}
+
+.timeline-item {
+  position: relative;
+  padding-left: 50px;
+  margin-bottom: 3rem;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: 13px; /* centers exactly on the 2px line based on widths */
+  top: 0;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--accent-primary, #06b6d4);
+}
+
+.timeline-content {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--accent-primary, #06b6d4);
+  border-radius: 12px;
+  padding: 1.5rem 1.75rem;
+  transition: all 0.3s ease;
+}
+
+.timeline-date {
+  color: var(--accent-primary, #06b6d4);
+  font-weight: 600;
+  font-size: 0.85rem;
+  margin-bottom: 0.4rem;
+}
+
+.timeline-title {
+  color: #f8fafc;
+  font-size: 1.15rem;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+.timeline-subtitle {
+  color: var(--text-secondary, #94a3b8);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+/* Magic Bento Effect overrides */
+.timeline-content.magic-bento-effect {
+  border: 1px solid rgba(255, 255, 255, 0.05); /* hide base border */
+}
+
+.timeline-content.magic-bento-effect::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 12px;
+  padding: 1px;
+  background: radial-gradient(
+    var(--glow-radius, 0) circle at var(--glow-x, 0) var(--glow-y, 0),
+    rgba(132, 0, 255, calc(var(--glow-intensity, 0) * 0.8)),
+    transparent 60%
+  );
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.timeline-content.magic-bento-effect::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    calc(var(--glow-radius, 0) * 1.5) circle at var(--glow-x, 0) var(--glow-y, 0),
+    rgba(132, 0, 255, calc(var(--glow-intensity, 0) * 0.15)),
+    transparent 80%
+  );
+  pointer-events: none;
+  border-radius: 12px;
+}
+
+/* Chroma Grid Effect overrides */
+.timeline-content.chroma-card-effect {
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.timeline-content.chroma-card-effect::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1.5px;
+  background: radial-gradient(
+    300px circle at var(--mouse-x, 0) var(--mouse-y, 0),
+    rgba(255, 255, 255, 0.4),
+    transparent 40%
+  );
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.3s;
+  pointer-events: none;
+}
+
+.timeline-content.chroma-card-effect:hover::before {
+  opacity: 1;
+}
