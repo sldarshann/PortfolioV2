@@ -25,7 +25,7 @@ const Hero = () => {
       <div style={{ position: 'absolute', bottom: '20%', right: '10%', width: '300px', height: '300px', background: 'var(--accent-secondary)', filter: 'blur(150px)', borderRadius: '50%', opacity: 0.3, zIndex: -1 }}></div>
       
       <div style={{ textAlign: 'center', zIndex: 1 }}>
-        <h2 className="hero-text" style={{ fontSize: '1.5rem', color: 'var(--accent-primary)', marginBottom: '1rem', letterSpacing: '2px', textTransform: 'uppercase', fontWeight: 600 }}>Hello, I'm</h2>
+        <p className="hero-text" style={{ fontSize: '1.5rem', color: 'var(--accent-primary)', marginBottom: '1rem', letterSpacing: '2px', textTransform: 'uppercase', fontWeight: 600, margin: '0 0 1rem 0' }}>Hello, I'm</p>
         <h1 className="hero-text" style={{ fontSize: 'clamp(3rem, 8vw, 6rem)', fontWeight: 800, marginBottom: '1rem', lineHeight: 1.1, letterSpacing: '-2px' }}>
           S L <span style={{ background: 'var(--accent-gradient)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>Darshan</span>
         </h1>

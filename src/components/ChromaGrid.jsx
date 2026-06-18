@@ -99,7 +99,7 @@ export const ChromaGrid = ({
           }}
         >
           <div className="chroma-img-wrapper" style={{ display: c.image ? 'block' : 'none' }}>
-            {c.image && <img src={c.image} alt={c.title} loading="lazy" />}
+            {c.image && <img src={c.image} alt={c.alt || c.title} loading="lazy" />}
           </div>
           <footer className="chroma-info" style={{ paddingTop: c.image ? '0.75rem' : '2rem', paddingBottom: '2rem' }}>
             <h3 className="name" style={{ fontSize: '1.25rem', fontWeight: 'bold' }}>{c.title}</h3>

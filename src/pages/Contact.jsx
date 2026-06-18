@@ -66,9 +66,11 @@ const Contact = () => {
             </a>
           </div>
           
-          <p style={{ color: 'var(--text-secondary)', fontSize: '0.95rem', marginTop: 'auto', paddingTop: '2rem' }}>
-            &copy; {new Date().getFullYear()} S L Darshan. All rights reserved.
-          </p>
+          <footer style={{ marginTop: 'auto', paddingTop: '2rem' }}>
+            <p style={{ color: 'var(--text-secondary)', fontSize: '0.95rem', margin: 0 }}>
+              &copy; {new Date().getFullYear()} S L Darshan. All rights reserved.
+            </p>
+          </footer>
         </div>
 
         {/* Right Side: Form */}

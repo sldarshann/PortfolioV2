@@ -5,7 +5,8 @@ import {
   SiC, SiCplusplus, SiPython, 
   SiHtml5, SiJavascript, SiReact, SiNodedotjs, 
   SiPostgresql, SiMongodb, SiJupyter, 
-  SiGit, SiFigma, SiGooglecloud, SiVercel, SiGlitch
+  SiGit, SiFigma, SiGooglecloud, SiVercel, SiGlitch, SiHuggingface, SiLangchain, SiPandas,
+  SiNumpy, SiScikitlearn
 } from 'react-icons/si';
 import { DiSqllite } from 'react-icons/di';
 import { FaJava, FaCss3 } from 'react-icons/fa';
@@ -59,7 +60,12 @@ const skillCategories = [
     color: '#f59e0b',
     skills: [
       { name: 'ML Basics', icon: <SiJupyter /> },
-      { name: 'Data Analytics', icon: <VscTerminalLinux /> }
+      { name: 'Data Analytics', icon: <VscTerminalLinux /> },
+      { name: 'HuggingFace', icon: <SiHuggingface/> },
+      { name: 'LangChain', icon: <SiLangchain/>},
+      { name: 'Pandas', icon: <SiPandas/>},
+      { name: 'NumPy', icon: <SiNumpy/>},
+      { name: 'Scikitlearn', icon: <SiScikitlearn/>}
     ]
   },
   {
